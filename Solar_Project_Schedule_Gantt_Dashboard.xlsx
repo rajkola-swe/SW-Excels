@@ -1,0 +1,32 @@
+# Solar Project Schedule Gantt Dashboard
+
+## Schedule Sheet
+
+| ID | Name                      | Duration | Start Date | Finish Date | Predecessors | Phase                            | Outline Level | Notes            |
+|----|---------------------------|----------|------------|-------------|--------------|----------------------------------|---------------|-----------------|
+| 1  | Project Initiation        | 5 days   | 9/1/2017   | 9/5/2017    |              | Design & Engineering | 1             |                 |
+| 2  | Design Specifications      | 10 days  | =B2       | =B2+C2     | 1            | Design & Engineering | 2             |                 |
+| 3  | Procurement Process       | 15 days  | =B3       | =B3+C3     | 1            | Procurement         | 2             |                 |
+| 4  | Site Preparation          | 20 days  | =B4       | =B4+C4     | 2            | Site Enabling Activities | 2            |                 |
+| 5  | Construction Phase 1      | 25 days  | =B5       | =B5+C5     | 3            | Construction        | 3             |                 |
+| ...| ...                       | ...      | ...        | ...         | ...          | ...                | ...           | ...             |
+
+## Gantt Chart
+
+![Gantt Chart Placeholder](#)
+
+## Dashboard
+
+- Total Tasks: 132
+- Completed: X
+- In Progress: Y
+- Upcoming: Z
+- Overall Progress: XX%
+
+---
+
+Color Coding:
+- **Design & Engineering**: Blue
+- **Procurement**: Green
+- **Site Enabling Activities**: Yellow
+- **Construction**: Red
